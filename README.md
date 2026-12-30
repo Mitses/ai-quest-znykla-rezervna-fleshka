@@ -11,7 +11,7 @@
 - tests19.md — план і журнал фактичного тестування ChatGPT.
 - Quest_Міцкус.ipynb — блокнот гри для Google Colab.
 - game-loop.png — блок-схема ігрового циклу.
-- offline_test_output.txt, lab20_example_output.txt — фактичний автономний вивід Python (MockChat, не Gemini).
+- offline_test_output.txt, lab20_example_output.txt — фактичний автономний вивід Python.
 
 ## Як грати
 Ви — студент-детектив. Знайдіть флешку R-08 та з’ясуйте, хто і чому її перемістив.
