@@ -8,7 +8,7 @@
 - SKILL.md — поведінкові правила ведучого.
 - map.png — карта переходів.
 - walkthrough.md — таблиця проходження для перевірки розв’язності.
-- tests19.md — план і журнал фактичного тестування ChatGPT.
+- tests19.md — план і журнал тестування ChatGPT.
 - Quest_Міцкус.ipynb — блокнот гри для Google Colab.
 - game-loop.png — блок-схема ігрового циклу.
 - offline_test_output.txt, lab20_example_output.txt — автономний вивід Python.
